@@ -1,0 +1,17 @@
+[project]
+name = "dodropletmanager"
+version = "0.1.0"
+description = "DigitalOcean Droplet Manager"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "flask>=3.1.3",
+    "pydo>=0.29.0",
+    "pyinstaller>=6.19.0",
+    "python-dotenv>=1.2.2",
+    "pywebview>=6.1",
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
